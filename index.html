@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>건축사사무소 디룸 · 모바일 앱과 게임</title>
+<meta name="description" content="건축사사무소 디룸(Droom Studio &amp; architects)은 모바일 앱과 게임을 만들어요. 밥상노트, 마지막 탈출로를 만들고 있어요.">
+<meta property="og:title" content="건축사사무소 디룸">
+<meta property="og:description" content="모바일 앱과 게임을 만들어요">
+<style>
+:root { --bg:#f6f7f4; --ink:#17201b; --soft:#56625b; --line:#d9ded8; --card:#fff; --brand:#1c6b4c; }
+@media (prefers-color-scheme: dark) { :root { --bg:#121613; --ink:#eef2ee; --soft:#a3afa7; --line:#2c342f; --card:#1a201c; --brand:#6fcf9f; } }
+* { box-sizing:border-box; margin:0; }
+body { background:var(--bg); color:var(--ink); font:16px/1.65 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif; word-break:keep-all; overflow-wrap:anywhere; }
+a { color:var(--brand); text-underline-offset:3px; }
+a:focus-visible { outline:3px solid var(--brand); outline-offset:3px; border-radius:4px; }
+.wrap { max-width:1000px; margin:0 auto; padding:0 20px; }
+header .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; padding-top:20px; padding-bottom:20px; }
+header b { font-size:18px; }
+nav { display:flex; gap:18px; }
+nav a { color:var(--ink); text-decoration:none; padding:8px 0; }
+.intro { padding-top:56px; padding-bottom:56px; }
+h1 { font-size:clamp(30px,6vw,50px); line-height:1.22; letter-spacing:-.035em; text-wrap:balance; }
+.intro p { color:var(--soft); font-size:18px; margin-top:16px; max-width:34em; }
+h2 { font-size:24px; letter-spacing:-.02em; margin-bottom:20px; }
+.apps { display:grid; gap:24px; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); }
+.app { background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; }
+.app > img { width:100%; height:auto; display:block; aspect-ratio:1024/500; object-fit:cover; }
+.body { padding:20px; display:flex; flex-direction:column; gap:12px; flex:1; }
+.name { display:flex; gap:12px; align-items:center; }
+.name img { width:52px; height:52px; border-radius:12px; }
+h3 { font-size:19px; line-height:1.3; letter-spacing:-.02em; }
+.state { color:var(--soft); font-size:14px; }
+.links { margin-top:auto; display:flex; flex-wrap:wrap; gap:6px 18px; font-weight:700; }
+.links a { padding:6px 0; }
+.about { padding-top:64px; padding-bottom:64px; }
+dl { border-top:1px solid var(--line); }
+dl div { display:grid; grid-template-columns:9em 1fr; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); }
+dt { color:var(--soft); }
+footer { color:var(--soft); font-size:14px; padding-bottom:40px; }
+@media (max-width:480px) { dl div { grid-template-columns:6.5em 1fr; } .intro { padding-top:32px; padding-bottom:40px; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>건축사사무소 디룸</b><nav><a href="#apps">앱</a><a href="#about">회사 정보</a></nav></div></header>
+<main>
+  <section class="wrap intro">
+    <h1>매일 쓰는 앱과<br>잠깐 즐기는 게임을 만들어요</h1>
+    <p>건축사사무소 디룸은 저녁 식단을 짜 주는 생활 앱과 오프라인으로 즐기는 퍼즐 게임을 직접 기획하고 개발해요.</p>
+  </section>
+  <section class="wrap" id="apps">
+    <h2>만든 앱</h2>
+    <div class="apps">
+      <article class="app">
+        <img src="img/road-feature.png" alt="마지막 탈출로 게임 대표 이미지" width="1024" height="500">
+        <div class="body">
+          <div class="name"><img src="img/road-icon.webp" alt="" width="52" height="52"><div><h3>마지막 탈출로: 좀비 길잇기 퍼즐</h3><div class="state">Android · Google Play 출시</div></div></div>
+          <p>타일을 돌려 길을 잇고, 그 길을 직접 운전해 좀비 떼에서 탈출하는 오프라인 무료 퍼즐이에요.</p>
+          <div class="links"><a href="https://play.google.com/store/apps/details?id=com.droom.ruinescape">Google Play에서 보기</a></div>
+        </div>
+      </article>
+      <article class="app">
+        <img src="img/bobsang-feature.png" alt="밥상노트 앱 대표 이미지" width="1024" height="500">
+        <div class="body">
+          <div class="name"><img src="img/bobsang-icon.png" alt="" width="52" height="52"><div><h3>밥상노트 - 주간 식단·장보기</h3><div class="state">Android · 출시 준비 중</div></div></div>
+          <p>식구 수와 입맛에 맞춘 평일 저녁 식단과 장보기 목록을 한 번에 만들어요. 남은 재료는 다음 날 반찬에 이어 써요.</p>
+          <div class="links"><a href="https://docs.google.com/document/d/1gq5xHkxZv-dqyydsdfr4SpMEqgc3C2nwfBRNY8XURDc/view">개인정보처리방침</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="wrap about" id="about">
+    <h2>회사 정보</h2>
+    <dl>
+      <div><dt>상호</dt><dd>건축사사무소 디룸</dd></div>
+      <div><dt>영문 상호</dt><dd>Droom Studio &amp; architects</dd></div>
+      <div><dt>대표</dt><dd>seok seok</dd></div>
+      <div><dt>하는 일</dt><dd>모바일 앱·게임 개발</dd></div>
+      <div><dt>문의</dt><dd><a href="mailto:droom0314@gmail.com">droom0314@gmail.com</a></dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="wrap">© 2026 건축사사무소 디룸</footer>
+</body>
+</html>
